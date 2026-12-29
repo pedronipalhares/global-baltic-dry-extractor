@@ -1,0 +1,23 @@
+{
+  "name": "Global · Baltic dry",
+  "hosts": [
+    "api.investing.com",
+    "www.investing.com"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_baltic_dry",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_BALTIC_DRY_DAILY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
